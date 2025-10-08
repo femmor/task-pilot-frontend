@@ -1,11 +1,13 @@
-import DesignSystemDemo from './components/DesignSystemDemo';
-import { ThemeProvider } from './contexts/ThemeProvider';
+import { Header } from './components';
+import { useTheme } from './hooks/useTheme';
 
 const App = () => {
+  const { isDarkMode } = useTheme();
+
   return (
-    <ThemeProvider>
-      <DesignSystemDemo />
-    </ThemeProvider>
+    <div className="min-h-screen" data-theme={isDarkMode ? 'dark' : 'light'}>
+      <Header />
+    </div>
   );
 };
 
