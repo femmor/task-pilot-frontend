@@ -113,6 +113,10 @@ html {
     color: var(--text-color);
 }
 
+.stat-card {
+    width: 250px;
+}
+
 /* Mobile Responsive Styles */
 @media (max-width: 768px) {
     .app-container {

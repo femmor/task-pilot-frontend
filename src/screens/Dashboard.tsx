@@ -1,11 +1,16 @@
-import { Welcome } from "../components"
+import { Stats, Welcome } from "../components"
 import { formatDate } from "../utils/formatDate"
 
 const Dashboard = () => {
     return (
         <>
-            <Welcome />
-            <span>{formatDate(new Date().toString())}</span>
+            <div className="welcome-container">
+                <Welcome />
+                <span>{formatDate(new Date().toString())}</span>
+            </div>
+            <div className="stats-container my-8">
+                <Stats />
+            </div>
         </>
     )
 }
