@@ -1,5 +1,9 @@
 import React, { useState } from 'react';
 import { useTheme } from '../hooks/useTheme';
+import { FaSun, FaMoon } from "react-icons/fa";
+import { FaArrowTrendUp } from "react-icons/fa6";
+
+
 
 const DesignSystemDemo: React.FC = () => {
     const [showModal, setShowModal] = useState(false);
@@ -32,7 +36,13 @@ const DesignSystemDemo: React.FC = () => {
                             onClick={toggleTheme}
                             title={`Switch to ${isDarkMode ? 'light' : 'dark'} mode`}
                         >
-                            {isDarkMode ? '☀️' : '🌙'}
+                            {isDarkMode ? <FaSun
+                                size={20}
+                                color={colors.warning}
+                            /> : <FaMoon
+                                size={20}
+                                color={colors.textMuted}
+                            />}
                         </button>
                     </div>
                 </div>
@@ -127,8 +137,8 @@ const DesignSystemDemo: React.FC = () => {
                             <div className="text-3xl font-bold mb-1">1,234</div>
                             <div className="text-sm mb-2">Total Tasks</div>
                             <div className="inline-flex items-center text-sm px-2 py-1 rounded-full" style={{ backgroundColor: 'rgba(255, 255, 255, 0.2)' }}>
-                                <span>↗</span>
-                                <span className="ml-1">+12% this month</span>
+                                <FaArrowTrendUp className="text-white" />
+                                <span className="ml-1 px-3 py-2">+12% this month</span>
                             </div>
                         </div>
                     </div>
@@ -141,19 +151,27 @@ const DesignSystemDemo: React.FC = () => {
                         <div className="space-y-3">
                             <div className="flex items-center gap-3 p-2 border rounded bg-green-50">
                                 <div className="h-3 w-3 rounded-full bg-green-500"></div>
-                                <span className="text-sm text-green-700">Success state</span>
+                                <span className="text-sm" style={{
+                                    color: colors.success
+                                }}>Success state</span>
                             </div>
                             <div className="flex items-center gap-3 p-2 border rounded bg-yellow-50">
                                 <div className="h-3 w-3 rounded-full bg-yellow-500"></div>
-                                <span className="text-sm text-yellow-700">Warning state</span>
+                                <span className="text-sm" style={{
+                                    color: colors.warning
+                                }}>Warning state</span>
                             </div>
                             <div className="flex items-center gap-3 p-2 border rounded bg-red-50">
                                 <div className="h-3 w-3 rounded-full bg-red-500"></div>
-                                <span className="text-sm text-red-700">Error state</span>
+                                <span className="text-sm" style={{
+                                    color: colors.danger
+                                }}>Error state</span>
                             </div>
                             <div className="flex items-center gap-3 p-2 border rounded bg-blue-50">
                                 <div className="h-3 w-3 rounded-full bg-blue-500"></div>
-                                <span className="text-sm text-blue-700">Info state</span>
+                                <span className="text-sm" style={{
+                                    color: colors.primary
+                                }}>Info state</span>
                             </div>
                         </div>
                     </div>
@@ -227,25 +245,33 @@ const DesignSystemDemo: React.FC = () => {
                                     <div className="h-16 rounded-lg mb-2 flex items-center justify-center" style={{ backgroundColor: colors.primary }}>
                                         <span className="text-white font-medium text-sm">Primary</span>
                                     </div>
-                                    <div className="text-xs">{colors.primary}</div>
+                                    <div className="text-xs" style={{
+                                        color: colors.primary
+                                    }}>{colors.primary}</div>
                                 </div>
                                 <div className="text-center">
                                     <div className="h-16 rounded-lg mb-2 flex items-center justify-center" style={{ backgroundColor: colors.textMuted }}>
                                         <span className="text-white font-medium text-sm">Secondary</span>
                                     </div>
-                                    <div className="text-xs">{colors.textMuted}</div>
+                                    <div className="text-xs" style={{
+                                        color: colors.textMuted
+                                    }}>{colors.textMuted}</div>
                                 </div>
                                 <div className="text-center">
                                     <div className="h-16 rounded-lg mb-2 flex items-center justify-center" style={{ backgroundColor: colors.success }}>
                                         <span className="text-white font-medium text-sm">Success</span>
                                     </div>
-                                    <div className="text-xs">{colors.success}</div>
+                                    <div className="text-xs" style={{
+                                        color: colors.success
+                                    }}>{colors.success}</div>
                                 </div>
                                 <div className="text-center">
                                     <div className="h-16 rounded-lg mb-2 flex items-center justify-center" style={{ backgroundColor: colors.warning }}>
                                         <span className="text-white font-medium text-sm">Warning</span>
                                     </div>
-                                    <div className="text-xs">{colors.warning}</div>
+                                    <div className="text-xs" style={{
+                                        color: colors.warning
+                                    }}>{colors.warning}</div>
                                 </div>
                             </div>
                         </div>
@@ -258,27 +284,43 @@ const DesignSystemDemo: React.FC = () => {
                             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                                 <div className="text-center">
                                     <div className="h-16 border-2 rounded-lg mb-2 flex items-center justify-center" style={{ backgroundColor: colors.bg, borderColor: colors.border }}>
-                                        <span className="font-medium text-sm">Background</span>
+                                        <span className="font-medium text-sm" style={{
+                                            color: colors.text
+                                        }}>Background</span>
                                     </div>
-                                    <div className="text-xs">Dynamic</div>
+                                    <div className="text-xs" style={{
+                                        color: colors.textMuted
+                                    }}>Dynamic</div>
                                 </div>
                                 <div className="text-center">
                                     <div className="h-16 border-2 rounded-lg mb-2 flex items-center justify-center" style={{ backgroundColor: colors.surface, borderColor: colors.border }}>
-                                        <span className="font-medium text-sm">Surface</span>
+                                        <span className="font-medium text-sm" style={{
+                                            color: colors.text
+                                        }}>Surface</span>
                                     </div>
-                                    <div className="text-xs">Dynamic</div>
+                                    <div className="text-xs" style={{
+                                        color: colors.textMuted
+                                    }}>Dynamic</div>
                                 </div>
                                 <div className="text-center">
                                     <div className="h-16 border-2 rounded-lg mb-2 flex items-center justify-center" style={{ borderColor: colors.border }}>
-                                        <span className="font-medium text-sm">Border</span>
+                                        <span className="font-medium text-sm" style={{
+                                            color: colors.text
+                                        }}>Border</span>
                                     </div>
-                                    <div className="text-xs">Dynamic</div>
+                                    <div className="text-xs" style={{
+                                        color: colors.textMuted
+                                    }}>Dynamic</div>
                                 </div>
                                 <div className="text-center">
                                     <div className="h-16 rounded-lg mb-2 flex items-center justify-center" style={{ backgroundColor: colors.bg }}>
-                                        <span className="font-medium text-sm">Text</span>
+                                        <span className="font-medium text-sm" style={{
+                                            color: colors.text
+                                        }}>Text</span>
                                     </div>
-                                    <div className="text-xs">Dynamic</div>
+                                    <div className="text-xs" style={{
+                                        color: colors.textMuted
+                                    }}>Dynamic</div>
                                 </div>
                             </div>
                         </div>
@@ -322,7 +364,7 @@ const DesignSystemDemo: React.FC = () => {
                                     Components Modal
                                 </h2>
                                 <button
-                                    className="text-xl"
+                                    className="text-xl btn btn-ghost btn-sm rounded-full"
                                     style={{ color: colors.textMuted }}
                                     onClick={() => setShowModal(false)}
                                 >
@@ -358,13 +400,13 @@ const DesignSystemDemo: React.FC = () => {
                             </div>
                             <div className="flex gap-3 p-6 border-t" style={{ borderColor: colors.border }}>
                                 <button
-                                    className="btn btn-secondary flex-1"
+                                    className="btn btn-secondary flex-1 btn-lg"
                                     onClick={() => setShowModal(false)}
                                 >
                                     Cancel
                                 </button>
                                 <button
-                                    className="btn btn-primary flex-1"
+                                    className="btn btn-primary flex-1 btn-lg"
                                     onClick={() => setShowModal(false)}
                                 >
                                     Save Changes
