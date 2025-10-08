@@ -113,8 +113,18 @@ html {
     color: var(--text-color);
 }
 
+/* Stats */
 .stat-card {
     width: 250px;
+}
+
+/* Add Task */
+.add-task-container {
+    margin: 1rem 0;
+}
+
+.add-task-container button {
+    width: 300px;
 }
 
 /* Mobile Responsive Styles */

@@ -1,5 +1,7 @@
 import { Stats, Welcome } from "../components"
 import { formatDate } from "../utils/formatDate"
+import { RiAddCircleLine } from "react-icons/ri";
+
 
 const Dashboard = () => {
     return (
@@ -10,6 +12,10 @@ const Dashboard = () => {
             </div>
             <div className="stats-container my-8">
                 <Stats />
+            </div>
+            <div className="add-task-container">
+                <button className="btn btn-primary btn-lg">
+                    <RiAddCircleLine style={{ marginRight: '0.3rem' }} size={20} /> Add New Task</button>
             </div>
         </>
     )
