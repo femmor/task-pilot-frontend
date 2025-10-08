@@ -1,3 +1,4 @@
+import { Outlet } from "react-router";
 import { useTheme } from "../hooks/useTheme"
 
 const Content = () => {
@@ -6,7 +7,9 @@ const Content = () => {
     return (
         <div className="content" style={{
             color: colors.text
-        }}>Content</div>
+        }}>
+            <Outlet />
+        </div>
     )
 }
 export default Content

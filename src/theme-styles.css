@@ -85,6 +85,12 @@ body {
     background-color: rgba(15, 23, 42, 0.8);
 }
 
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
 /* Button variants */
 .btn {
     display: inline-flex;
@@ -870,6 +876,23 @@ span {
 
 .bg-blue-500 {
     background-color: var(--primary-color);
+}
+
+/* Add bg-gray variations 50 to 900 */
+.bg-gray-50 {
+    background-color: #f9fafb;
+}
+
+.bg-gray-100 {
+    background-color: #f3f4f6;
+}
+
+.bg-gray-200 {
+    background-color: #e5e7eb;
+}
+
+.bg-gray-300 {
+    background-color: #d1d5db;
 }
 
 .text-green-300 {

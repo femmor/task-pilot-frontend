@@ -3,6 +3,7 @@ import { BsFillGrid1X2Fill } from "react-icons/bs";
 import { FaTasks } from "react-icons/fa";
 import { RiPieChart2Fill } from "react-icons/ri";
 import { FiSettings } from "react-icons/fi";
+import { NavLink } from "react-router";
 import { useTheme } from "../hooks/useTheme";
 
 
@@ -27,19 +28,95 @@ const Sidebar = ({ isOpen = false, onClose }: SidebarProps) => {
                     <FaTimes />
                 </button>
             </div>
-            <nav className="space-y-2">
-                <div className="flex items-center gap-2 p-3 my-8 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700 cursor-pointer">
-                    <BsFillGrid1X2Fill className="inline-block mr-2" size={20} color={colors.text} /> <span>Dashboard</span>
-                </div>
-                <div className="flex items-center gap-2 p-3 my-8 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700 cursor-pointer">
-                    <FaTasks className="inline-block mr-2" size={20} color={colors.text} /> <span>Tasks</span>
-                </div>
-                <div className="flex items-center gap-2 p-3 my-8 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700 cursor-pointer">
-                    <RiPieChart2Fill className="inline-block mr-2" size={20} color={colors.text} /> <span>Analytics</span>
-                </div>
-                <div className="flex items-center gap-2 p-3 my-8 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700 cursor-pointer">
-                    <FiSettings className="inline-block mr-2" size={20} color={colors.text} /> <span>Settings</span>
-                </div>
+            <nav className="space-y-1">
+                <NavLink
+                    to="/dashboard"
+                    className={({ isActive }) =>
+                        `flex items-center gap-3 px-3 py-3 mx-2 my-1 rounded-lg transition-all duration-200 cursor-pointer relative ${isActive
+                            ? 'font-medium shadow-md'
+                            : 'hover:bg-opacity-10 hover:bg-blue-500'
+                        }`
+                    }
+                    style={({ isActive }) => ({
+                        backgroundColor: isActive ? colors.primary : 'transparent',
+                        borderLeft: isActive ? `4px solid ${colors.primary}` : '4px solid transparent',
+                        paddingLeft: isActive ? '12px' : '16px',
+                        color: isActive ? '#ffffff' : colors.text
+                    })}
+                >
+                    {({ isActive }) => (
+                        <>
+                            <BsFillGrid1X2Fill className="flex-shrink-0" size={20} color={isActive ? '#ffffff' : colors.text} />
+                            <span className="font-medium">Dashboard</span>
+                        </>
+                    )}
+                </NavLink>
+                <NavLink
+                    to="/tasks"
+                    className={({ isActive }) =>
+                        `flex items-center gap-3 px-3 py-3 mx-2 my-1 rounded-lg transition-all duration-200 cursor-pointer relative ${isActive
+                            ? 'font-medium shadow-md'
+                            : 'hover:bg-opacity-10 hover:bg-blue-500'
+                        }`
+                    }
+                    style={({ isActive }) => ({
+                        backgroundColor: isActive ? colors.primary : 'transparent',
+                        borderLeft: isActive ? `4px solid ${colors.primary}` : '4px solid transparent',
+                        paddingLeft: isActive ? '12px' : '16px',
+                        color: isActive ? '#ffffff' : colors.text
+                    })}
+                >
+                    {({ isActive }) => (
+                        <>
+                            <FaTasks className="flex-shrink-0" size={20} color={isActive ? '#ffffff' : colors.text} />
+                            <span className="font-medium">Tasks</span>
+                        </>
+                    )}
+                </NavLink>
+                <NavLink
+                    to="/analytics"
+                    className={({ isActive }) =>
+                        `flex items-center gap-3 px-3 py-3 mx-2 my-1 rounded-lg transition-all duration-200 cursor-pointer relative ${isActive
+                            ? 'font-medium shadow-md'
+                            : 'hover:bg-opacity-10 hover:bg-blue-500'
+                        }`
+                    }
+                    style={({ isActive }) => ({
+                        backgroundColor: isActive ? colors.primary : 'transparent',
+                        borderLeft: isActive ? `4px solid ${colors.primary}` : '4px solid transparent',
+                        paddingLeft: isActive ? '12px' : '16px',
+                        color: isActive ? '#ffffff' : colors.text
+                    })}
+                >
+                    {({ isActive }) => (
+                        <>
+                            <RiPieChart2Fill className="flex-shrink-0" size={20} color={isActive ? '#ffffff' : colors.text} />
+                            <span className="font-medium">Analytics</span>
+                        </>
+                    )}
+                </NavLink>
+                <NavLink
+                    to="/settings"
+                    className={({ isActive }) =>
+                        `flex items-center gap-3 px-3 py-3 mx-2 my-1 rounded-lg transition-all duration-200 cursor-pointer relative ${isActive
+                            ? 'font-medium shadow-md'
+                            : 'hover:bg-opacity-10 hover:bg-blue-500'
+                        }`
+                    }
+                    style={({ isActive }) => ({
+                        backgroundColor: isActive ? colors.primary : 'transparent',
+                        borderLeft: isActive ? `4px solid ${colors.primary}` : '4px solid transparent',
+                        paddingLeft: isActive ? '12px' : '16px',
+                        color: isActive ? '#ffffff' : colors.text
+                    })}
+                >
+                    {({ isActive }) => (
+                        <>
+                            <FiSettings className="flex-shrink-0" size={20} color={isActive ? '#ffffff' : colors.text} />
+                            <span className="font-medium">Settings</span>
+                        </>
+                    )}
+                </NavLink>
             </nav>
         </aside>
     )
