@@ -15,7 +15,7 @@ const App = () => {
   };
 
   return (
-    <div className="min-h-screen app-container" data-theme={isDarkMode ? 'dark' : 'light'}>
+    <div className="app-container" data-theme={isDarkMode ? 'dark' : 'light'}>
       <Header onMenuToggle={toggleSidebar} />
       <div
         className={`mobile-drawer-overlay ${isSidebarOpen ? 'active' : ''}`}

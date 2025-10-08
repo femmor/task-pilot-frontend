@@ -6,3 +6,5 @@ export { default as Footer } from './Footer';
 export { default as Welcome } from './Welcome';
 export { default as Stats } from './Stats';
 export { default as Stat } from './Stat';
+export { default as Task } from './Task';
+export { default as TaskList } from './TaskList';

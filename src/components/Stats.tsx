@@ -6,7 +6,7 @@ interface Stat {
 }
 
 const statistics: Stat[] = [
-  { label: 'Pending Tasks', value: 5 },
+  { label: 'Pending', value: 5 },
   { label: 'In Progress', value: 2 },
   { label: 'Completed', value: 8 },
 ]
