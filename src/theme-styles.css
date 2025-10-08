@@ -26,6 +26,9 @@
     /* Backgrounds */
     --input-bg: #ffffff;
     --edit-input-bg: #ffffff;
+    --sidebar-bg-color: #ffffff;
+    --content-bg-color: #f8fafc;
+    --footer-bg-color: #ffffff;
 }
 
 /* Dark theme variables */
@@ -55,6 +58,9 @@
     /* Backgrounds */
     --input-bg: #1e293b;
     --edit-input-bg: #0f172a;
+    --sidebar-bg-color: #1e293b;
+    --content-bg-color: #0f172a;
+    --footer-bg-color: #1e293b;
 }
 
 /* Base styles */
@@ -493,6 +499,26 @@ span {
     margin-right: 2rem;
 }
 
+.my-2 {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.my-4 {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.my-6 {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.my-8 {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
 .max-w-2xl {
     max-width: 42rem;
 }
@@ -559,7 +585,6 @@ span {
 
 .min-h-screen {
     min-height: 100vh;
-    background-color: var(--bg-color);
 }
 
 .rounded {

@@ -1,16 +1,27 @@
-import { FaMoon, FaSun } from "react-icons/fa";
+import { FaMoon, FaSun, FaBars } from "react-icons/fa";
 import { useTheme } from "../hooks/useTheme";
 import { CiSearch } from "react-icons/ci";
 
+interface HeaderProps {
+    onMenuToggle: () => void;
+}
 
-const Header = () => {
+const Header = ({ onMenuToggle }: HeaderProps) => {
     const { colors, toggleTheme, isDarkMode } = useTheme();
 
     return (
         <nav className="navbar navbar-sticky">
-            <div className="max-w-7xl mx-auto px-4 lg:px-8">
+            <div className="px-4 lg:px-8">
                 <div className="flex justify-between items-center h-16">
-                    <div className="flex items-center">
+                    <div className="flex items-center gap-4">
+                        <button
+                            className="mobile-menu-toggle"
+                            onClick={onMenuToggle}
+                            title="Toggle menu"
+                            aria-label="Toggle navigation menu"
+                        >
+                            <FaBars />
+                        </button>
                         <h1 className="text-xl font-bold mb-0" style={{ color: colors.text }}>
                             Task Pilot
                         </h1>
