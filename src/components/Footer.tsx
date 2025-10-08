@@ -4,9 +4,12 @@ const Footer = () => {
     const { colors } = useTheme();
 
     return (
-        <footer className="footer" style={{
+        <footer className="footer flex justify-between items-center" style={{
             color: colors.text
-        }}>Footer</footer>
+        }}>
+            <p>&copy; {new Date().getFullYear()} TaskPilot. All rights reserved.</p>
+            <p>Built with ❤️ by Egomson Emmanuel.</p>
+        </footer>
     )
 }
 export default Footer

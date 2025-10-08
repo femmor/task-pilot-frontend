@@ -23,7 +23,7 @@ const Header = ({ onMenuToggle }: HeaderProps) => {
                             <FaBars />
                         </button>
                         <h1 className="text-xl font-bold mb-0" style={{ color: colors.text }}>
-                            Task Pilot
+                            TaskPilot
                         </h1>
                     </div>
                     <div className="flex items-center gap-2">
