@@ -160,6 +160,74 @@ body {
     margin-top: 0.5rem;
 }
 
+/*  Tasks Screen */
+.kanban-board {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.kanban-column {
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: var(--shadow);
+}
+
+.task-card {
+    background: var(--background);
+    margin-top: 0.75rem;
+    padding: 0.75rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    cursor: grab;
+}
+
+
+/* Analytics Screen */
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.analytics-card {
+    background: var(--surface);
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+/* Settings Screen */
+.settings-section {
+    background: var(--surface);
+    padding: 1.5rem;
+    margin-top: 1rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.profile-settings {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.switch {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+
+
 /* Mobile Responsive Styles */
 @media (max-width: 768px) {
     .app-container {
