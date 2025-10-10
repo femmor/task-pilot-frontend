@@ -11,7 +11,7 @@ const Tasks = () => {
                         <option>In Progress</option>
                         <option>Completed</option>
                     </select>
-                    <button className="btn btn-primary">+ Add Task</button>
+                    <button className="btn btn-primary btn-lg">+ Add Task</button>
                 </div>
             </div>
 
