@@ -30,7 +30,7 @@ const Sidebar = ({ isOpen = false, onClose }: SidebarProps) => {
             </div>
             <nav className="space-y-1">
                 <NavLink
-                    to="/dashboard"
+                    to="/"
                     className={({ isActive }) =>
                         `flex items-center gap-3 px-3 py-3 mx-2 my-1 rounded-lg transition-all duration-200 cursor-pointer relative ${isActive
                             ? 'font-medium shadow-md'
@@ -41,13 +41,12 @@ const Sidebar = ({ isOpen = false, onClose }: SidebarProps) => {
                         backgroundColor: isActive ? colors.primary : 'transparent',
                         borderLeft: isActive ? `4px solid ${colors.primary}` : '4px solid transparent',
                         paddingLeft: isActive ? '12px' : '16px',
-                        color: isActive ? '#ffffff' : colors.text
                     })}
                 >
                     {({ isActive }) => (
                         <>
                             <BsFillGrid1X2Fill className="flex-shrink-0" size={20} color={isActive ? '#ffffff' : colors.text} />
-                            <span className="font-medium">Dashboard</span>
+                            <span className={`font-bold ${isActive ? 'text-white' : colors.text}`}>Dashboard</span>
                         </>
                     )}
                 </NavLink>
@@ -69,7 +68,7 @@ const Sidebar = ({ isOpen = false, onClose }: SidebarProps) => {
                     {({ isActive }) => (
                         <>
                             <FaTasks className="flex-shrink-0" size={20} color={isActive ? '#ffffff' : colors.text} />
-                            <span className="font-medium">Tasks</span>
+                            <span className={`font-bold ${isActive ? 'text-white' : colors.text}`}>Tasks</span>
                         </>
                     )}
                 </NavLink>
@@ -91,7 +90,7 @@ const Sidebar = ({ isOpen = false, onClose }: SidebarProps) => {
                     {({ isActive }) => (
                         <>
                             <RiPieChart2Fill className="flex-shrink-0" size={20} color={isActive ? '#ffffff' : colors.text} />
-                            <span className="font-medium">Analytics</span>
+                            <span className={`font-bold ${isActive ? 'text-white' : colors.text}`}>Analytics</span>
                         </>
                     )}
                 </NavLink>
@@ -113,7 +112,7 @@ const Sidebar = ({ isOpen = false, onClose }: SidebarProps) => {
                     {({ isActive }) => (
                         <>
                             <FiSettings className="flex-shrink-0" size={20} color={isActive ? '#ffffff' : colors.text} />
-                            <span className="font-medium">Settings</span>
+                            <span className={`font-bold ${isActive ? 'text-white' : colors.text}`}>Settings</span>
                         </>
                     )}
                 </NavLink>

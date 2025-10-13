@@ -13,7 +13,7 @@ createRoot(document.getElementById('root')!).render(
         <Routes>
           <Route path="/" element={<App />}>
             <Route index element={<Dashboard />} />
-            <Route path="dashboard" element={<Dashboard />} />
+            <Route path="/" element={<Dashboard />} />
             <Route path="tasks" element={<Tasks />} />
             <Route path="analytics" element={<Analytics />} />
             <Route path="settings" element={<Settings />} />
